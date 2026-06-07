@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Architecture | DecodeLabs Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <div class="logo">
+                <span>DecodeLabs</span>
+            </div>
+            
+            <button class="nav-toggle" aria-label="toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav class="nav-container">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active">Home</a></li>
+                    <li><a href="#" class="nav-link">About</a></li>
+                    <li><a href="#" class="nav-link">Services</a></li>
+                    <li><a href="#" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="btn-action">Get Started</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-layout">
+        
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">The Responsive Architecture</h1>
+                <p class="hero-subtitle">A Strategic Execution Framework for Full-Stack Interns</p>
+                <div class="hero-actions">
+                    <button class="btn-primary">Explore Blueprint</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard-grid">
+            
+            <aside class="side-panel">
+                <div class="panel-card">
+                    <h3>Component Control</h3>
+                    <p class="panel-desc">Manage interface component configurations manually.</p>
+                    
+                    <div class="search-box">
+                        <input type="text" placeholder="Search components..." id="component-search">
+                    </div>
+
+                    <div class="interactive-switch">
+                        <button id="state-trigger" class="btn-secondary">Toggle System State</button>
+                    </div>
+
+                    <div id="status-badge" class="status-box hidden">
+                        <p>Status: Active Verification Passed</p>
+                    </div>
+
+                    <ul class="component-list">
+                        <li class="list-item"><span>Header Module</span><span class="badge-dot"></span></li>
+                        <li class="list-item"><span>Hero Section</span><span class="badge-dot"></span></li>
+                        <li class="list-item"><span>Grid Engine</span><span class="badge-dot"></span></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <section class="content-grid-wrapper">
+                <div class="grid-container">
+                    <article class="content-card">
+                        <div class="card-icon" aria-hidden="true">🛠️</div>
+                        <h2>Digital Craftsmanship</h2>
+                        <p>Build the future by masterfully shaping digital raw materials into fluid, intuitive user interfaces.</p>
+                    </article>
+
+                    <article class="content-card">
+                        <div class="card-icon" aria-hidden="true">🌐</div>
+                        <h2>Universal Access</h2>
+                        <p>Strict WCAG compliance ensures experiences remain completely dynamic, inclusive, and descriptive.</p>
+                    </article>
+
+                    <article class="content-card">
+                        <div class="card-icon" aria-hidden="true">📐</div>
+                        <h2>Semantic Integrity</h2>
+                        <p>Leveraging semantic structural tags to outline clear content tables for screen readers and modern AI agents.</p>
+                    </article>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 DecodeLabs Internship Program. Designed with precision and structural empathy.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const navContainer = document.querySelector('.nav-container');
+
+        navToggle.addEventListener('click', () => {
+            const isOpened = navToggle.getAttribute('aria-expanded') === 'true';
+            
+            if (isOpened) {
+                navToggle.setAttribute('aria-expanded', 'false');
+                navContainer.classList.remove('nav-open');
+            } else {
+                navToggle.setAttribute('aria-expanded', 'true');
+                navContainer.classList.add('nav-open');
+            }
+        });
+    </script>
+</body>
+</html>
